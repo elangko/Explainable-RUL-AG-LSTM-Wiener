@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+cmapss/
+*.txt.gz
+.DS_Store
+.vscode/
+.idea/
+*.png
+!docs/*.png
